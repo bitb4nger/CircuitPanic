@@ -70,8 +70,8 @@ void drawWall(bool dotted) {
 }
 
 // ---- sound -----------------------------------------------------------------
-uint8_t  crackleFrames = 36;   // ~600 ms at 60 fps
-uint16_t maxToggleUs   = 400;  // ceiling of the random toggle interval
+uint8_t  crackleFrames = 60;   // ~1 s at 60 fps (tuned on hardware)
+uint16_t maxToggleUs   = 200;  // toggle interval ceiling (tuned on hardware)
 
 void speakerInit() {
   pinMode(PIN_SPEAKER_1, OUTPUT);
